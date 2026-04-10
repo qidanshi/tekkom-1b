@@ -1,0 +1,52 @@
+				body
+				h1{
+					color: white;
+				}
+				a {
+				  color: white;
+				  text-decoration: none;
+				}
+
+				a:hover {
+				  color: pink;
+				  text-decoration: none; 
+				}
+
+				.header{
+					padding: 20px;
+					background-color: #8A00F5;
+					text-align: center;
+
+				}
+				.sidebar{
+					color: white;
+					background-color: #9311ED;
+					width: 20%;
+					height: 300px;
+					float: left;																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																		
+					text-indent: 20px;
+					font-family: calibri light, sans serif;
+					font-weight: bold;
+				}
+				.main{
+					background-color: white;
+					color: black;
+					width: 78.4%;
+					height: 300px;
+					float: left;
+					margin-left: 20px;
+				}
+				.footer{
+					background-color: salmon;
+					color: white;
+					height: 20%;
+					padding: 10px;
+					text-align: center;
+					clear: both;
+				}	
+				.senter{
+					font-family: calibri, sans serif;
+				}
+				.sente{
+					text-align: justify;
+				}
